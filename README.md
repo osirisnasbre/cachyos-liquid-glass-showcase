@@ -2,22 +2,22 @@
 
 # Liquid Glass for CachyOS
 
-**Technology** · KDE Plasma, Wayland, Kvantum, Python
+A KDE Plasma 6.8 desktop on Wayland with a custom top panel, dock, Control Center and three live monitors.
 
-## Overview
+## Inspecting the last minute
 
-The top panel puts the clock, system tray and Control Center within easy reach. Three desktop widgets show performance, disk activity and system status against a neutral glass background.
+Hover over a graph to read a sample. Click to pin it, then press **Escape** to resume live readings. While pinned, the average and peak use the visible history up to the selected sample.
 
-When a workload spikes, you can inspect the last minute of activity directly on the desktop. Hover over a graph to read a sample, click to hold it and press Escape to return to live readings. While a sample is pinned, the average and peak reflect the visible history up to that point.
+| Widget | What it shows |
+| --- | --- |
+| Performance | CPU, GPU and memory on a common percentage scale |
+| Disks | Per-volume storage and physical disk activity, with solid read lines and dashed write lines |
+| System | Network throughput, gateway latency, packet loss and the processes using the most CPU or memory |
 
-## Design challenge
+## Beyond the widgets
 
-Dense charts need to stay legible as widgets shrink. CPU, GPU and memory share a percentage scale so their peaks are easy to compare. Disk graphs use solid lines for reads and dashed lines for writes, leaving color available to signal resource pressure.
+The Control Center brings together per-display brightness, MPRIS media controls and Spectacle screenshots. In Dolphin, folder colors and storage indicators carry the same palette into the file manager. Konsole uses a translucent terminal profile.
 
-## Why there is no download
+**Implementation** · QML and Python for the monitors, with Plasma, KWin and Kvantum shaping the workspace.
 
-The desktop layout depends on a particular Plasma session, window theme and set of monitoring tools. The installers also change existing desktop preferences. This portfolio entry documents the configured workspace without distributing those profile changes.
-
----
-
-**Project showcase** · This repository contains only the project description. The source and release files are private.
+[Standby Clock](https://github.com/osirisnasbre/standby-clock-showcase) is a separate desktop project.
