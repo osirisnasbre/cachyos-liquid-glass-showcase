@@ -63,6 +63,8 @@ A dash marks an unavailable reading. This matters on machines with different gra
 
 ### Performance
 
+![Performance widget showing CPU threads, GPU load and memory use over the same minute](assets/previews/performance.png)
+
 CPU, GPU and RAM share a scale from zero to one hundred percent. A graph with its own automatic range can make a small fluctuation fill an entire panel. Here the height of the line stays comparable as the workload changes. The lower section adds the detail needed to investigate a reading, including individual logical CPUs, frequencies, temperatures, graphics memory use and the composition of system memory.
 
 The percentage colors follow a common progression across the desktop monitors. Blue covers readings through 70 percent. The display moves to yellow above 70, orange above 80 and red above 90. I use the colors to find a reading worth inspecting. A nearly full disk and a GPU running at high utilization can share a color while calling for very different decisions.
