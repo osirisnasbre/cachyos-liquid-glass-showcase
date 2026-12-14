@@ -17,6 +17,7 @@ Two everyday questions guided the project. When a computer briefly slows down, c
 <details>
 <summary><strong>Contents</strong></summary>
 
+1. [Panel and calendar](#panel-and-calendar)
 1. [Reading a spike after it happens](#reading-a-spike-after-it-happens)
 1. [Three ways to investigate a slow desktop](#three-ways-to-investigate-a-slow-desktop)
 1. [How a volume gets its drive label](#how-a-volume-gets-its-drive-label)
@@ -25,6 +26,15 @@ Two everyday questions guided the project. When a computer briefly slows down, c
 1. [Application styling and scope](#application-styling-and-scope)
 
 </details>
+
+## Panel and calendar
+
+<p align="center">
+  <img src="assets/previews/panel.png" alt="Plasma tray icons, weekday and clock on the translucent top panel"><br>
+  <img src="assets/previews/calendario.png" alt="December calendar with a highlighted day, month controls and translucent rounded edges">
+</p>
+
+The panel keeps the weekday and time in a single line. Opening the calendar gives the dates a darker surface so the wallpaper stays visible without obscuring the numbers.
 
 ## Reading a spike after it happens
 
