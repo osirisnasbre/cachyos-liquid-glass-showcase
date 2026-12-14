@@ -17,6 +17,7 @@ Two everyday questions guided the project. When a computer briefly slows down, c
 <details>
 <summary><strong>Contents</strong></summary>
 
+1. [Implementation](#implementation)
 1. [Panel and calendar](#panel-and-calendar)
 1. [Reading a spike after it happens](#reading-a-spike-after-it-happens)
 1. [Three ways to investigate a slow desktop](#three-ways-to-investigate-a-slow-desktop)
@@ -26,6 +27,16 @@ Two everyday questions guided the project. When a computer briefly slows down, c
 1. [Application styling and scope](#application-styling-and-scope)
 
 </details>
+
+## Implementation
+
+| Technology | Role |
+| --- | --- |
+| QML | Draws Plasma controls and monitor graphs. |
+| JavaScript | Places tiles on the Control Center grid. |
+| Python | Collects system and disk metrics. |
+| GLSL | Shades glass surfaces. |
+| Bash | Installs desktop components. |
 
 ## Panel and calendar
 
